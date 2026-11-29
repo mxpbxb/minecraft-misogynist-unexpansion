@@ -23,8 +23,8 @@ A [Horizon](https://playhorizon.dev) mod that takes the game back towards how it
   Pigstep disc in any chest or loot is one of C418's original discs instead, at random.
 - **Fishing as it was.** Treasure can be caught anywhere again, not only in open water (a pond fishes
   like the ocean), and tropical fish come 7 times in 100 instead of 2.
-- **The deep dark, your way.** `worldgen.cfg` sets how much of the deep underground is deep dark
-  (1.0 is vanilla's) and whether it generates its sculk (on at first). With sculk off, sculk
+- **The deep dark's sculk, your way.** `worldgen.cfg` sets whether the deep dark generates its sculk
+  (on at first). With sculk off, sculk
   patches (the deep dark's sculk floors, sensors and shriekers) and loose sculk veins no longer
   generate, and the sculk is only crafted (below); terrain already generated keeps its sculk, and
   ancient city buildings still have the sculk built into them.
@@ -122,15 +122,12 @@ removed.
 `worldgen.cfg`, beside it, is written the first time a world is opened:
 
 ```
-deep_dark = 1.0
 sculk = on
 ```
 
-`deep_dark` is how much of the deep underground is deep dark: 1.0 is vanilla's amount, 2.0 about
-twice as much, 0.5 about half, 0 none (the deep dark is widened or narrowed in the climate it needs,
-in vanilla's terrain and in every Biomes O' Plenty region alike). `sculk` turns the deep dark's sculk,
-sensors and shriekers `on` or `off`; with it off the deep dark is bare deepslate caves and no warden
-is summoned there. Both change only terrain generated after the world is next opened.
+`sculk` turns the deep dark's sculk, sensors and shriekers `on` or `off`; with it off the deep dark
+is bare deepslate caves and no warden is summoned there. It changes only terrain generated after the
+world is next opened.
 
 ## The old water's switches
 
