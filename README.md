@@ -44,6 +44,9 @@ A [Horizon](https://playhorizon.dev) mod that takes the game back towards how it
   so even on a server that hasn't got this mod.
 - **Enchanting costs the full level it asks for.** A level 30 enchantment takes 30 levels, a level 8
   one 8, not vanilla's 1 to 3. The table's tooltip still shows vanilla's 1 to 3.
+- **No Curse of Binding.** Nothing gives it any more (loot and trades leave it out), and anything
+  that a player carries with it (worn, in the inventory, or a book) gets Curse of Vanishing in its
+  place within a second: armour comes off as any other, and vanishes at death.
 - **Shields block half.** A raised shield takes 50% of a hit's damage; the other half still hurts.
 - **Piercing and Multishot together.** A crossbow can have both, from the table, an anvil or `/enchant`.
 - **Crossbow rockets.** A firework rocket shot from a crossbow never hurts the player who shot it

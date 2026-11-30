@@ -14,7 +14,7 @@ import zlib
 from pathlib import Path
 
 out = Path(sys.argv[1])
-NS, VERSION = "misogynist_unexpansion", "0.2.2"
+NS, VERSION = "misogynist_unexpansion", "0.2.3"
 if out.exists():
     shutil.rmtree(out)
 data, assets = out / "data" / NS, out / "assets" / NS
@@ -142,10 +142,21 @@ write(pack / "assets" / "minecraft" / "atlases" / "blocks.json", {"sources": [
     for texture, sprite in (("still", "still"), ("flow", "flow"), ("still", "overlay"))
 ]})
 
+# No Curse of Binding: nothing gives it any more. It is out of the loot and trade tags (vanilla's
+# lists without it); the native half swaps it for Curse of Vanishing on what players carry.
+mc = out / "data" / "minecraft"
+for tag, values in {
+    "on_random_loot": ["#minecraft:non_treasure", "minecraft:vanishing_curse", "minecraft:frost_walker", "minecraft:mending"],
+    "tradeable": ["#minecraft:non_treasure", "minecraft:vanishing_curse", "minecraft:frost_walker", "minecraft:mending"],
+    "treasure": ["minecraft:vanishing_curse", "minecraft:swift_sneak", "minecraft:soul_speed", "minecraft:frost_walker",
+                 "minecraft:mending", "minecraft:wind_burst"],
+}.items():
+    write(mc / "tags" / "enchantment" / f"{tag}.json", {"replace": True, "values": values})
+
 (out / "horizon-mod.toml").write_text(f'''id = "{NS}"
 name = "Minecraft Misogynist Unexpansion (assets)"
 version = "{VERSION}"
-description = "The recipes, items and old water textures of Minecraft Misogynist Unexpansion: honey, glow ink, froglights, fish eggs and a Potion of Dolphin's Grace, crafted. Needs misogynist_unexpansion_native."
+description = "The recipes, items and old water textures of Minecraft Misogynist Unexpansion: honey, glow ink, froglights, fish eggs and a Potion of Dolphin's Grace, crafted; and no Curse of Binding (what had it has Curse of Vanishing). Needs misogynist_unexpansion_native."
 authors = ["mxpbxb"]
 api = "0.2"
 side = "both"
