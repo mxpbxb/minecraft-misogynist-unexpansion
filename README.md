@@ -162,7 +162,10 @@ Install both, then press Build in the launcher:
   piece of world generation. It can't be crafted, and a broken one drops nothing.
 - On a server, the babies' looks (a villager's clothes, a horse's colour, a sheep's wool) come
   from the server a few times a second, so it needs this mod too.
-- Babies are drawn without held items or armour, and a sitting or lying wolf or cat baby stands.
+- A baby zombie or piglin wears its armour and holds its items as the old ones did (the grown armour,
+  shrunk with the body), but without enchantment glint or armour trims. A burning baby's flames are
+  two crossed sheets rather than turned to face you, and an old baby casts no shadow. A sitting or
+  lying wolf or cat baby stands.
 - The old water lighting (water dimming light by 3 a block, not 1): Horizon has no hook into its
   light engine for it. Underwater particles, drips and ambience are vanilla's too, and Respiration
   doesn't brighten the old fog.
