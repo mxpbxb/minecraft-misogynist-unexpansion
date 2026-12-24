@@ -105,6 +105,13 @@ A [Horizon](https://playhorizon.dev) mod that takes the game back towards how it
 
   The sculk and bottle o' enchanting recipes come from the native mod, so the content mod's file
   stays the same as servers that check it know.
+- **Weapons, for the old combat mod's attack speed:**
+  - A spear's jab pushes nothing back (its held charge still does), and its stab plays as fast as a
+    sword's swing. Lunge throws you forward at most once a second; a jab before then still stabs.
+  - On a spear, Sharpness, Smite and Bane of Arthropods add half the damage they would.
+  - A mace hits 1 harder, and its smash adds three quarters of vanilla's for the height fallen
+    (Density's part is unchanged).
+  - An axe reaches half a block less than a sword.
 
 ## Choosing which mobs go
 
