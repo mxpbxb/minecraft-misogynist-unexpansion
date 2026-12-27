@@ -1,8 +1,7 @@
 //! Weapons, as this pack fights with them (with the old combat mod's attack speed):
 //!
 //! - A spear's jab (a left click) pushes nothing back; its charge (held, then run in) still does.
-//!   Its stab plays as fast as a sword's swing (`mixins/spear_stab.rs`), and Lunge dashes at most
-//!   once a second (`mixins/lunge_cooldown.rs`).
+//!   Lunge dashes at most once a second (`mixins/lunge_cooldown.rs`).
 //! - On a spear, Sharpness, Smite and Bane of Arthropods add half the damage they would.
 //! - A mace hits 1 harder, and its smash adds less for the height fallen, Density aside
 //!   (`mixins/mace_fall.rs`).
