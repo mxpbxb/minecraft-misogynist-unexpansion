@@ -171,6 +171,10 @@ pub fn scan(host: &mut dyn ServerHost, level: LevelRef, hurts: bool) {
     let mut looks = if hurts { LOOKS } else { 0 };
     for e in level.all_entities(host).unwrap_or_default() {
         let Some(kind) = e.kind(host).map(|k| k.id(host)) else { continue };
+        if hurts && kind == crate::nautilus::KIND {
+            crate::nautilus::plain(host, e);
+            continue;
+        }
         if !matches!(kind.as_str(), DROWNED | "minecraft:husk" | "minecraft:parched" | "minecraft:stray") {
             continue;
         }

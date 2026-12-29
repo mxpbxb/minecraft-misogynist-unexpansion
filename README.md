@@ -6,7 +6,7 @@ A [Horizon](https://playhorizon.dev) mod that takes the game back towards how it
 
 - **Takes out mobs.** By default: dolphins, foxes, sniffers, copper golems, allays, turtles, bees,
   parrots, husks, strays, polar bears, pandas, camels, llamas, phantoms, frogs, glow squids,
-  striders, camel husks, armadillos, axolotls, happy ghasts, sulfur cubes, nautiluses, trader llamas,
+  striders, camel husks, armadillos, axolotls, happy ghasts, sulfur cubes, trader llamas,
   zombie nautiluses, bogged, parched, breezes, creakings, tadpoles and goats. None spawn, and those
   already in a world are gone when they load.
 - **Some mobs keep to their own places.** Husks and parched are hurt badly by water and rain, and
@@ -14,6 +14,9 @@ A [Horizon](https://playhorizon.dev) mod that takes the game back towards how it
   lit campfire, furnace, blast furnace or smoker. Drowned are hurt out of water (rain will do), never
   set out for a beach, wait in the water until prey on land is within four blocks, and go back once
   it gets away. (Husks, parched and strays are among the mobs taken out unless you keep them.)
+- **The nautilus is just a small fish.** A tenth of its size, with a cod's health: it can't be fed,
+  tamed, bred, ridden or armoured, and never attacks. Nautilus armour is gone from chests, with the
+  recipe for the netherite one.
 - **No new looks for old mobs.** Cows, pigs and chickens only come in their original look (no cold
   or warm ones), and wolves only as the original wolf with its classic sounds (none of the eight
   newer wolves). Old ones are changed back too, checked every two seconds.
@@ -127,7 +130,7 @@ dolphin = removed
 fox = kept
 ```
 
-Every listed mob is removed at first except the warden, who is kept; write `warden = removed` to take
+Every listed mob is removed at first except the warden and the nautilus, who are kept; write `warden = removed` to take
 him out too. A saved change takes hold within ten seconds. Nothing else (zombies, creepers...) can be
 removed.
 
