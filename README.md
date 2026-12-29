@@ -9,6 +9,11 @@ A [Horizon](https://playhorizon.dev) mod that takes the game back towards how it
   striders, camel husks, armadillos, axolotls, happy ghasts, sulfur cubes, nautiluses, trader llamas,
   zombie nautiluses, bogged, parched, breezes, creakings, tadpoles and goats. None spawn, and those
   already in a world are gone when they load.
+- **Some mobs keep to their own places.** Husks and parched are hurt badly by water and rain, and
+  outside deserts and badlands. Strays are hurt outside cold biomes, and near fire, lava, magma or a
+  lit campfire, furnace, blast furnace or smoker. Drowned are hurt out of water (rain will do), never
+  set out for a beach, wait in the water until prey on land is within four blocks, and go back once
+  it gets away. (Husks, parched and strays are among the mobs taken out unless you keep them.)
 - **No new looks for old mobs.** Cows, pigs and chickens only come in their original look (no cold
   or warm ones), and wolves only as the original wolf with its classic sounds (none of the eight
   newer wolves). Old ones are changed back too, checked every two seconds.

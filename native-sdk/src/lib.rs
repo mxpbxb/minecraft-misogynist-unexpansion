@@ -50,6 +50,7 @@ mod config;
 mod enchant;
 mod farming;
 mod ground;
+mod homes;
 mod retired;
 mod villagers;
 mod water;
@@ -220,6 +221,7 @@ fn more_tropical_fish(v: &mut Value) {
 impl Hooks for Mod {
     fn register(&self, r: &mut dyn Registrar, _: &RegistrationContext) {
         combat::register(r);
+        r.entity_part(homes::DROWNED, homes::DrownedGoals);
         let egg = r.item_key(villagers::ITEM);
         r.item_part(egg, villagers::CarriedVillager);
         for id in ["minecraft:turtle_scute", "minecraft:turtle_egg"] {
@@ -394,6 +396,9 @@ impl Hooks for Mod {
         let n = SCAN.fetch_add(1, Ordering::Relaxed);
         if n % 10 == 0 {
             babies::scan(host, level);
+        }
+        if n % 10 == 3 {
+            homes::scan(host, level, n % 20 == 3);
         }
         if n % 20 == 7 {
             binding::scan(host, level);
